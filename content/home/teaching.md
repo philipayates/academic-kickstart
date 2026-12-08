@@ -27,9 +27,9 @@ weight = 30
 
 _[Department of Mathematical Sciences](https://csh.depaul.edu/academics/mathematical-sciences/Pages/default.aspx)_
 
-**Autumn Quarter 2026**
-+ MAT 350/427: Bayesian Statistics
-+ MAT 441: Applied Statistics I
+**Winter Quarter 2027**
++ MAT 348: Applied Statistical Methods
++ MAT 442: Applied Statistics II
   
 **Past Quarters: Autumn Quarter 2017 to Spring Quarter 2026**
 + ENV 260: Environmental Data Analysis
